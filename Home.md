@@ -157,3 +157,7 @@ This is our example:
   </dict>
 </plist>
 ```
+
+## Further reading:
+
+Twocanoes has a very good and detailed [tutorial](https://twocanoes.com/building-a-single-sign-on-extension-on-macos/) on how to build an SSO Extension. You might want to read it in order to understand some of the steps above.
