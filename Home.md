@@ -158,6 +158,47 @@ This is our example:
 </plist>
 ```
 
+## Configuration with ExtensionData
+
+This app accepts configuration of biometric policy. An example: 
+
+```
+                <key>ExtensionData</key>
+                <dict>
+                     <key>UseTouchIDOrWatchCurrentSet</key>
+                     <true/>
+                     <key>ReuseUnlock</key>
+                     <true/>
+                </dict>
+```
+
+Add the `ExtensionData` block  right before `<key>PlatformSSO</key>`.
+
+One of these two keys need to be present if you want to enforce the use of biometrics: 
+
+```
+ <key>UseTouchIDOrWatchCurrentSet</key>
+ <true/>
+```
+
+or 
+
+```
+ <key>UseTouchIDOrWatchAny</key>
+ <true/>
+```
+
+If one of these keys is configured, you can also use one or all of these keys:
+
+```
+ <key>PasswordFallback</key>
+ <true/>
+ <key>ReuseUnlock</key>
+ <true/>
+```
+
+There's not much documentation about these keys, but you can read about what they add here: https://developer.apple.com/documentation/authenticationservices/asauthorizationproviderextensionloginconfiguration/usersecureenclavekeybiometricpolicy-swift.struct
+
 ## Further reading:
 
 Twocanoes has a very good and detailed [tutorial](https://twocanoes.com/building-a-single-sign-on-extension-on-macos/) on how to build an SSO Extension. You might want to read it in order to understand some of the steps above.
