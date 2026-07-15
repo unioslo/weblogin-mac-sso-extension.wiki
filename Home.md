@@ -57,14 +57,6 @@ This is our example:
     <key>PayloadContent</key>
     <array>
       <dict>
-        <key>BaseURL</key>
-        <string>https://<your-keycloak-instance>/realms/<your-realm></string>
-        <key>Issuer</key>
-        <string>https://<your-keycloak-instance>/realms/<your-realm></string>
-        <key>Audience</key>
-        <string>psso</string>
-        <key>ClientID</key>
-        <string>psso</string>
         <key>PayloadDisplayName</key>
         <string>Weblogin SSOE</string>
         <key>PayloadIdentifier</key>
@@ -130,6 +122,17 @@ This is our example:
           <key>AllowDeviceIdentifiersInAttestation</key>
           <true />
         </dict>
+        <key>ExtensionData</key>
+             <dict>
+		  <key>BaseURL</key>
+		  <string>https://mykeycloak.com/realms/myrealm</string>
+		  <key>Issuer</key>
+		  <string>https://mykeycloak.com/realms/myrealm</string>
+		  <key>Audience</key>
+		  <string>psso</string>
+		  <key>ClientID</key>
+		  <string>psso</string>
+             </dict>
         <key>TeamIdentifier</key>
         <string>YOURTEAM</string>
         <key>Type</key>
