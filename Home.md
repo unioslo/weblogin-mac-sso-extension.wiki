@@ -163,7 +163,11 @@ This is our example:
 
 ## Configuration with ExtensionData
 
-This app accepts configuration of biometric policy. An example: 
+This app is configured by using the `ExtensionData` dictionary as you see above in the profile example.
+
+All the supported keys are listed here: https://github.com/unioslo/weblogin-mac-sso-extension/wiki/ExtensionData-values
+
+It also accepts the configuration of biometric policy. An example: 
 
 ```
                 <key>ExtensionData</key>
