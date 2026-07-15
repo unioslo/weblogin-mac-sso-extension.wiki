@@ -1,7 +1,7 @@
 This app accepts the following keys on the ExtensionData payload: 
 
 
-| Key | Type  | ------------- | Mandatory | 
+| Key | Type  | Example | Mandatory | 
 | ----- | ------ | -------------------- | --------- |
 | BaseURL | String | `https://mykeycloak.com/realms/myrealm` | Yes |
 | Issuer | String | `https://mykeycloak.com/realms/myrealm` | Yes |
