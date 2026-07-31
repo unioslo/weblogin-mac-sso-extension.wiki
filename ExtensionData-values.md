@@ -12,3 +12,4 @@ This app accepts the following keys on the ExtensionData payload:
 | UseTouchIDOrWatchAny | Boolean | `true` | No |
 | PasswordFallback | Boolean | `true` | No |
 | ReuseUnlock | Boolean | `true` | No |  
+| ProfilePictureURLClaim | String | `picture` | No |
