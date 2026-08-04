@@ -13,6 +13,7 @@ This app accepts the following keys on the ExtensionData payload:
 | PasswordFallback | Boolean | `true` | No |
 | ReuseUnlock | Boolean | `true` | No |  
 | ProfilePictureURLClaim | String | `picture` | No |
+| SilentUserRegistrationDuringSetupAssistant | Boolean | `false` | No | 
 | ForceIDPReauthentication** | Boolean | `false` | No |
 | ForceLocalReauthentication** | Boolean | `false` | No | 
 
