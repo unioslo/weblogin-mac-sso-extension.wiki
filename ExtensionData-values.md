@@ -16,6 +16,7 @@ This app accepts the following keys on the ExtensionData payload:
 | SilentUserRegistrationDuringSetupAssistant | Boolean | `false` | No | 
 | ForceIDPReauthentication** | Boolean | `false` | No |
 | ForceLocalReauthentication** | Boolean | `false` | No | 
+| includePlatformSSOAuthorizationScopes | Boolean | `false` | No |
 
 Non-exhaustive explanation of these keys:
 
