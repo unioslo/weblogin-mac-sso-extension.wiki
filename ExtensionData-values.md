@@ -17,6 +17,7 @@ This app accepts the following keys on the ExtensionData payload:
 | ForceIDPReauthentication** | Boolean | `false` | No |
 | ForceLocalReauthentication** | Boolean | `false` | No | 
 | includePlatformSSOAuthorizationScopes | Boolean | `false` | No |
+| FetchKerberosTGT | Boolean | `true` | No |
 
 Non-exhaustive explanation of these keys:
 
