@@ -16,6 +16,8 @@ This app accepts the following keys on the ExtensionData payload:
 | SilentUserRegistrationDuringSetupAssistant | Boolean | `false` | No | 
 | ForceIDPReauthentication** | Boolean | `false` | No |
 | ForceLocalReauthentication** | Boolean | `false` | No | 
+| GroupRequestClaimName | String | `groups` | No, see https://github.com/unioslo/weblogin-mac-sso-extension/wiki/Group-configuration |
+| GroupResponseClaimName | String | `groups` | No, see https://github.com/unioslo/weblogin-mac-sso-extension/wiki/Group-configuration |
 | includePlatformSSOAuthorizationScopes | Boolean | `false` | No |
 | FetchKerberosTGT | Boolean | `true` | No |
 
