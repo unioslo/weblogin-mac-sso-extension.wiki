@@ -22,9 +22,15 @@ This app accepts the following keys on the ExtensionData payload:
 | FetchKerberosTGT | Boolean | `true` | No |
 | ServerNonceExpirationTime | Integer | 120 | No |
 | AllowUserSkipSSO | Boolean | `true` | No |
+| AlternativePictureBaseURL | String | https://mypicturerepo.com/ | No |
 
 Non-exhaustive explanation of these keys:
 
 - `ForceIDPReauthentication` - works only when the AuthenticationMethod is Password. When this key is set to `true` (`<true/>`), whenever Keycloak requests a reauthentication from the user, the new authentication will be performed on the IdP,. When it is `false`, it will simply requires the user to type his password, which will be checked against Keycloak. The main purpose here is basically to force MFA when reauthentication is required.
 
 - `ForceLocalReauthentication` - it will require the user to reauthenticate locally (either with TouchID or Password) when Keycloak requires reauthentication. This is useful when using `UserSecureEnclaveKey` as the Authentication Method, so that, whenever Keycloak asks for reauthentication, the user needs to authenticate. This prevents a silent reauthentication and adds the user presence requirement to an authentication. 
+
+- `AlternativePictureBaseURL` - allows fetching user pictures from some other URL than that one configured on the `picture` claim of the id token when the latter is present.
+
+- `AllowUserSkipSSO` - Prevents the user from turning off this extension on the app window.
+
