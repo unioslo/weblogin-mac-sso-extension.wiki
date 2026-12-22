@@ -20,6 +20,8 @@ This app accepts the following keys on the ExtensionData payload:
 | GroupResponseClaimName | String | `groups` | No, see https://github.com/unioslo/weblogin-mac-sso-extension/wiki/Group-configuration |
 | includePlatformSSOAuthorizationScopes | Boolean | `false` | No |
 | FetchKerberosTGT | Boolean | `true` | No |
+| ServerNonceExpirationTime | Integer | 120 | No |
+| AllowUserSkipSSO | Boolean | `true` | No |
 
 Non-exhaustive explanation of these keys:
 
